@@ -1,0 +1,5 @@
+physical_qubits,sabre_improvement_pct,stochastic_improvement_pct,tket_improvement_pct,cirq_improvement_pct,qmap_improvement_pct
+54,25.52,46.98,39.13,26.14,51.62
+80,34.93,47.17,41.51,29.05,55.1
+127,36.06,53.87,47.41,45.27,70.86
+433,47.97,58.28,47.53,60.68,71.15

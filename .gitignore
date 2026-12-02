@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+*.pdf
+*.pptx
+*.log
+*.pem
+*.key
+.env
+.env.*
+examples/xor_swap
